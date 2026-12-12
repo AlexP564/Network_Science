@@ -1,0 +1,21 @@
+Nodes: 400727
+Edges: 3200440
+Density: 0.0000199303
+Avg in-degree: 7.986584382884108
+Avg out-degree: 7.986584382884108
+Max in-degree: 2747
+Max out-degree: 10
+Min in-degree: 1
+Min out-degree: 0
+Global clustering coefficient: 0.16048944967784642
+Average local clustering: 0.42143170162741844
+Number of triangles: 3686467
+Number of Weakly Connected Components: 1
+Largest Weakly Connected Component size: 400727
+Number of Strongly Connected Components: 13292
+Largest Strongly Connected Component size: 380167
+Approx diameter: 53
+Average shortest path length (giant component): 13.560783683327461
+Degree assortativity: -0.020251137858852554
+Avg betweenness: 1038.9841737641837
+Top 5 eigenvector nodes: [(32, 1.0), (335, 0.5035599912758353), (8, 0.39924750114973634), (2887, 0.1462594529855818), (97, 0.14210841620470913)]
